@@ -1,4 +1,4 @@
-const API_URL = 'https://script.google.com/macros/s/AKfycbxAuaeI8BC3HfNlkKdn84P4rYIGMcPMmuh0trOBza58fQ0GMTAVXpMDmxHdCVUP-5pvFQ/exec'; // <-- ganti
+const API_URL = 'https://script.google.com/macros/s/AKfycbzCVXsRAhbz06GoMGPjShMEpJZqQqQeXJWgyDqG1p07fnKX8LNiR3sg4rrTDagEUtdigw/exec'; // <-- ganti
 
 // helper call
 async function api(action, payload={}, token='') {
